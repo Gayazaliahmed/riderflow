@@ -1,0 +1,5 @@
+{
+  "name": "RideFlow Auto-Accept",
+  "description": "A modern ride-hailing companion app to auto-accept rides from Uber, Ola, Rapido, and Namma Yatri based on custom filters.",
+  "requestFramePermissions": []
+}
